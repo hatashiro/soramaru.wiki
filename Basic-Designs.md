@@ -18,10 +18,12 @@ This is documentation for some basic designs. It includes features, workflows an
 
 ## APIs
 
+- `/auth/twitter`
+  - `GET` to login
+
 - `/session` Twitter session login/logout
-  - `GET` to check login
-  - `POST` to login?
-  - `DELETE` to logout?
+  - `GET` to check current session
+  - `DELETE` to logout
 
 - `/twitter/lists`
   - `GET` to get my lists
