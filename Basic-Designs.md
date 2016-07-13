@@ -28,13 +28,14 @@ This is documentation for some basic designs. It includes features, workflows an
 - `/twitter/lists`
   - `GET` to get my lists
 
-- `/twitter/lists/:name`
+- `/twitter/lists/:owner/:slug`
   - `GET` to get image tweets in a list
     - `?from=:tweetid`
     - `?to=:tweetid`
 
-- `/twitter/like/:tweetid`
+- `/twitter/like`
   - `POST` to like and archive a tweet
+  - `{ owner, slug, tweetId }`
 
 - `/archives`
   - `GET` to get archived images, in the same format with `/twitter/lists/:name`
