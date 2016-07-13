@@ -38,4 +38,7 @@ This is documentation for some basic designs. It includes features, workflows an
   - `{ owner, slug, tweetId }`
 
 - `/archives`
+  - `GET` to get a list of archives
+
+- `/archives/:owner/:slug`
   - `GET` to get archived images, in the same format with `/twitter/lists/:name`
